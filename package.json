@@ -1,0 +1,13 @@
+{
+  "name": "proyecto_node_tt",
+  "version": "1.0.0",
+  "description": "Proyecto integrador NodeJS Talento Tech",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Leonardo",
+  "license": "ISC"
+}
